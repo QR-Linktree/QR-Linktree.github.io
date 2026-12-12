@@ -306,8 +306,10 @@ Chaque lien mène vers une page GitHub Pages accessible publiquement regroupant 
 
 ## The Weeknd
 
+* [Starboy](https://qr-linktree.github.io/Pages/Weeknd/starboy.html)
 * [Dawn FM](https://qr-linktree.github.io/Pages/Weeknd/dawnfm.html)
 
 ## Wu-Tang Clan
 
 * [Enter the Wu-Tang (36 Chambers)](https://qr-linktree.github.io/Pages/WuTangClan/enterthewutang.html)
+
