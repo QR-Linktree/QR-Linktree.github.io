@@ -161,6 +161,7 @@ Chaque lien mène vers une page GitHub Pages accessible publiquement regroupant 
 
 ## Gorillaz
 
+* [The Now Now](https://qr-linktree.github.io/Pages/Gorillaz/thenownow.html)
 * [Demon Days](https://qr-linktree.github.io/Pages/Gorillaz/demondays.html)
 
 ## GZA
