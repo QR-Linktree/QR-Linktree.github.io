@@ -285,6 +285,7 @@ Chaque lien mène vers une page GitHub Pages accessible publiquement regroupant 
 
 ## Stevie Wonder
 
+* [Innervisions](https://qr-linktree.github.io/Pages/StevieWonder/innervisions.html)
 * [Songs in the Key of Life](https://qr-linktree.github.io/Pages/StevieWonder/songsinthekeyoflife.html)
 
 ## Tame Impala
