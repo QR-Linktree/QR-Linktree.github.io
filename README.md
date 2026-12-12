@@ -51,6 +51,7 @@ Chaque lien mène vers une page GitHub Pages accessible publiquement regroupant 
 * [Nas](#nas)
 * [Népal](#népal)
 * [Notorious B.I.G.](#notorious-big)
+* [N.W.A](#n.w.a)
 * [Olivia Dean](#olivia-dean)
 * [Pink Floyd](#pink-floyd)
 * [Playboi Carti](#playboi-carti)
@@ -259,6 +260,10 @@ Chaque lien mène vers une page GitHub Pages accessible publiquement regroupant 
 ## Notorious B.I.G.
 
 * [Ready to Die](https://qr-linktree.github.io/Pages/NotoriousBIG/readytodie.html)
+
+## N.W.A
+
+* [Straight Outta Compton](https://qr-linktree.github.io/Pages/NWA/straightouttacompton.html)
 
 ## Olivia Dean
 
