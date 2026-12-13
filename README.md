@@ -34,6 +34,7 @@ Chaque lien mène vers une page GitHub Pages accessible publiquement regroupant 
 * [Jamiroquai](#jamiroquai)
 * [Johnny Hallyday](#johnny-hallyday)
 * [JPEGMAFIA](#jpegmafia)
+* [Justice](#justice)
 * [Kanye West](#kanye-west)
 * [Kendrick Lamar](#kendrick-lamar)
 * [Kid Cudi](#kid-cudi)
