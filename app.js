@@ -3,6 +3,7 @@ const norm = s => String(s).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const year = d => parseInt(d.releaseDate, 10);
 const byArtist = (a, b) => a.artist.localeCompare(b.artist, "fr") || year(a) - year(b);
+// Un bouton par tri : "dir" vaut 1 (croissant) ou -1 (inversé)
 const sorters = {
   artist: (a, b, dir) => dir * byArtist(a, b),
   added: (a, b, dir) => dir * (String(a.addedDate).localeCompare(String(b.addedDate)) || a.id - b.id),
@@ -17,7 +18,13 @@ const ORDER = ["Hip-Hop", "Jazz", "Rock", "Soul", "Électronique"];
 const rank = g => ORDER.includes(g) ? ORDER.indexOf(g) : ORDER.length;
 const genres = [...new Set(vinylCollection.map(d => d.genre))]
   .sort((a, b) => rank(a) - rank(b) || a.localeCompare(b, "fr"));
-const state = { tab: "collection", q: "", genre: "", period: "", sort: "artist", dir: 1 };
+const VIEW_KEY = "discotheque-vue";
+const ICONS = {
+  list: '<rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/>',
+  grid: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>'
+};
+const savedView = (() => { try { return localStorage.getItem(VIEW_KEY); } catch { return null; } })();
+const state = { tab: "collection", q: "", genre: "", period: "", sort: "artist", dir: 1, view: savedView === "list" ? "list" : "grid" };
 
 function card(d) {
   const target = CONFIG.openInNewTab ? 'target="_blank" rel="noopener"' : "";
@@ -53,6 +60,12 @@ function render() {
   $("#status").textContent = total;
   $("#apply").textContent = `Voir ${total}`;
   $("#clear").hidden = !state.q;
+  const next = state.view === "grid" ? "list" : "grid";
+  const label = next === "list" ? "Affichage en liste" : "Affichage en grille";
+  $("#grid").classList.toggle("list", state.view === "list");
+  $("#view").innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[next]}</svg>`;
+  $("#view").setAttribute("aria-label", label);
+  $("#view").title = label;
   $("#genre").value = state.genre;
   $("#period").value = state.period;
   document.querySelectorAll("[data-sort]").forEach(b => {
@@ -84,6 +97,11 @@ $("#drawer").onclick = e => { if (e.target === e.currentTarget) e.currentTarget.
 document.addEventListener("click", e => {
   const b = e.target.closest("button");
   if (!b) return;
+  if (b.id === "view") {
+    const view = state.view === "grid" ? "list" : "grid";
+    try { localStorage.setItem(VIEW_KEY, view); } catch {}
+    set({ view });
+  }
   if (b.dataset.genre !== undefined) set({ genre: b.dataset.genre });
   const key = b.dataset.sort;
   if (key) set({ sort: key, dir: key === state.sort ? -state.dir : SORTS[key].dir });

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c1813">
-<title>Mes disques</title>
+<title>Discothèque</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -28,7 +28,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Filtres</span>
     </button>
   </div>
-  <div id="chips" class="chips"></div>
+  <div class="bar">
+    <div id="chips" class="chips"></div>
+    <button id="view" class="glass"></button>
+  </div>
   <p id="status" class="sr" aria-live="polite"></p>
   <div id="grid" class="grid"></div>
   <div id="empty" class="empty" hidden><p>Aucun disque ne correspond.</p><button class="glass pill" data-reset>Effacer la recherche et les filtres</button></div>

@@ -94,6 +94,10 @@ main {
     padding-top: 24px;
 }
 
+main {
+    padding-top: 2px;
+}
+
 .brand {
     display: flex;
     align-items: center;
@@ -382,6 +386,91 @@ select:disabled {
 .sorts button:disabled {
     opacity: 0.45;
     cursor: default;
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bar .chips {
+    flex: 1;
+    min-width: 0;
+}
+
+#view {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 99px;
+}
+
+.grid.list {
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+.list .card {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto auto 1fr;
+    grid-template-areas:
+        "c ."
+        "c t"
+        "c a"
+        "c m"
+        "c .";
+    column-gap: 14px;
+    padding: 8px 14px 8px 8px;
+    border-radius: 16px;
+}
+
+.list .cover {
+    grid-area: c;
+    margin: 0;
+    border-radius: 10px;
+}
+
+.list .card h2 {
+    grid-area: t;
+    padding: 0;
+}
+
+.list .card p {
+    grid-area: a;
+    padding: 0;
+}
+
+.list .card > small {
+    grid-area: m;
+    margin: 0;
+    padding: 0;
+}
+
+@media (min-width: 640px) {
+    .list .card {
+        grid-template-columns: 56px minmax(0, 1fr) auto;
+        grid-template-rows: 1fr auto auto 1fr;
+        grid-template-areas:
+            "c . ."
+            "c t m"
+            "c a m"
+            "c . .";
+    }
+
+    .list .card > small {
+        align-self: center;
+        font-size: 13px;
+    }
+}
+
+@media (hover: hover) {
+    .list .card:hover {
+        transform: translateX(4px);
+    }
 }
 
 @media (hover: hover) {
