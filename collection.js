@@ -22,7 +22,7 @@ const vinylCollection = [
     genre: "Soul",
     coverUrl: "Pages/StevieWonder/songsinthekeyoflife-cover.jpg",
     pageUrl: "Pages/StevieWonder/songsinthekeyoflife.html",
-    addedDate: "2025-03-22"
+    addedDate: "2025-03-20"
   },
   {
     id: 3,
@@ -32,7 +32,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/ATribeCalledQuest/wegotitfromherethank-cover.jpg",
     pageUrl: "Pages/ATribeCalledQuest/wegotitfromherethank.html",
-    addedDate: "2025-03-23"
+    addedDate: "2025-01-08"
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/AlphaWann/dondadamixtapevol1-cover.jpg",
     pageUrl: "Pages/AlphaWann/dondadamixtapevol1.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-06-20"
   },
   {
     id: 5,
@@ -52,7 +52,7 @@ const vinylCollection = [
     genre: "Reggae",
     coverUrl: "Pages/BobMarley/legend-cover.jpg",
     pageUrl: "Pages/BobMarley/legend.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-12-18"
   },
   {
     id: 6,
@@ -72,7 +72,7 @@ const vinylCollection = [
     genre: "Électronique",
     coverUrl: "Pages/DaftPunk/discovery-cover.jpg",
     pageUrl: "Pages/DaftPunk/discovery.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-04-22"
   },
   {
     id: 8,
@@ -92,7 +92,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/DeLaSoul/3feethigh-cover.jpg",
     pageUrl: "Pages/DeLaSoul/3feethigh.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-12-24"
   },
   {
     id: 10,
@@ -102,7 +102,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/Eminem/mmlp-cover.jpg",
     pageUrl: "Pages/Eminem/mmlp.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-12-21"
   },
   {
     id: 11,
@@ -122,7 +122,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KanyeWest/graduation-cover.jpg",
     pageUrl: "Pages/KanyeWest/graduation.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-05-11"
   },
   {
     id: 13,
@@ -142,7 +142,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KanyeWest/ye-cover.jpg",
     pageUrl: "Pages/KanyeWest/ye.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-12-24"
   },
   {
     id: 15,
@@ -152,7 +152,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KanyeWest/kidsseeghost-cover.jpg",
     pageUrl: "Pages/KanyeWest/kidsseeghost.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-12-31"
   },
   {
     id: 16,
@@ -162,7 +162,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KanyeWest/jesusisking-cover.jpg",
     pageUrl: "Pages/KanyeWest/jesusisking.html",
-    addedDate: "2025-03-23"
+    addedDate: "2025-02-28"
   },
   {
     id: 17,
@@ -172,7 +172,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/gkmc-cover.jpg",
     pageUrl: "Pages/KendrickLamar/gkmc.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-04-19"
   },
   {
     id: 18,
@@ -192,7 +192,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/uu-cover.jpg",
     pageUrl: "Pages/KendrickLamar/uu.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-05-29"
   },
   {
     id: 20,
@@ -222,7 +222,7 @@ const vinylCollection = [
     genre: "Bande originale",
     coverUrl: "Pages/LenaRaine/celeste-cover.jpg",
     pageUrl: "Pages/LenaRaine/celeste.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-12-31"
   },
   {
     id: 23,
@@ -232,7 +232,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/MFDoom/mmfood-cover.jpg",
     pageUrl: "Pages/MFDoom/mmfood.html",
-    addedDate: "2025-03-23"
+    addedDate: "2025-03-04"
   },
   {
     id: 24,
@@ -242,7 +242,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KidCudi/manonthemoon-cover.jpg",
     pageUrl: "Pages/KidCudi/manonthemoon.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-07-07"
   },
   {
     id: 25,
@@ -252,7 +252,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/LaurynHill/miseducation-cover.jpg",
     pageUrl: "Pages/LaurynHill/miseducation.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-02-07"
   },
   {
     id: 26,
@@ -262,7 +262,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/LedZeppelin/iv-cover.jpg",
     pageUrl: "Pages/LedZeppelin/iv.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-04-21"
   },
   {
     id: 27,
@@ -282,7 +282,7 @@ const vinylCollection = [
     genre: "Soul",
     coverUrl: "Pages/MickaelJackson/offthewall-cover.jpg",
     pageUrl: "Pages/MickaelJackson/offthewall.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-05-12"
   },
   {
     id: 29,
@@ -292,7 +292,7 @@ const vinylCollection = [
     genre: "Pop",
     coverUrl: "Pages/MickaelJackson/thriller-cover.jpg",
     pageUrl: "Pages/MickaelJackson/thriller.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-12-31"
   },
   {
     id: 30,
@@ -302,7 +302,7 @@ const vinylCollection = [
     genre: "Jazz",
     coverUrl: "Pages/MilesDavis/kindofblue-cover.jpg",
     pageUrl: "Pages/MilesDavis/kindofblue.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-04-08"
   },
   {
     id: 31,
@@ -312,7 +312,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/Nas/illmatic-cover.jpg",
     pageUrl: "Pages/Nas/illmatic.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-04-22"
   },
   {
     id: 32,
@@ -322,7 +322,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/Nepal/adiosbahamas-cover.jpg",
     pageUrl: "Pages/Nepal/adiosbahamas.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-06-27"
   },
   {
     id: 33,
@@ -352,7 +352,7 @@ const vinylCollection = [
     genre: "Soul",
     coverUrl: "Pages/SteveLacy/geminirights-cover.jpg",
     pageUrl: "Pages/SteveLacy/geminirights.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-04-05"
   },
   {
     id: 36,
@@ -372,7 +372,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/TravisScott/utopia-cover.jpg",
     pageUrl: "Pages/TravisScott/utopia.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-05-29"
   },
   {
     id: 38,
@@ -382,7 +382,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/Beatles/abbeyroad-cover.jpg",
     pageUrl: "Pages/Beatles/abbeyroad.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-04-21"
   },
   {
     id: 39,
@@ -392,7 +392,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/Beatles/letitbe-cover.jpg",
     pageUrl: "Pages/Beatles/letitbe.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-01-18"
   },
   {
     id: 40,
@@ -402,7 +402,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/TylerTheCreator/wolf-cover.jpg",
     pageUrl: "Pages/TylerTheCreator/wolf.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-01-18"
   },
   {
     id: 41,
@@ -432,7 +432,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/JohnnyHallyday/johnny-cover.jpg",
     pageUrl: "Pages/JohnnyHallyday/johnny.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-06-13"
   },
   {
     id: 44,
@@ -452,7 +452,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/ATribeCalledQuest/thelowendtheory-cover.jpg",
     pageUrl: "Pages/ATribeCalledQuest/thelowendtheory.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-04-07"
   },
   {
     id: 46,
@@ -462,7 +462,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/JPEGMafia/ilaydown-cover.jpg",
     pageUrl: "Pages/JPEGMafia/ilaydown.html",
-    addedDate: "2025-04-10"
+    addedDate: "2025-04-05"
   },
   {
     id: 47,
@@ -482,7 +482,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/RadioHead/inrainbows-cover.jpg",
     pageUrl: "Pages/RadioHead/inrainbows.html",
-    addedDate: "2025-04-13"
+    addedDate: "2025-02-15"
   },
   {
     id: 49,
@@ -502,7 +502,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/gnx-cover.jpg",
     pageUrl: "Pages/KendrickLamar/gnx.html",
-    addedDate: "2025-04-17"
+    addedDate: "2025-02-01"
   },
   {
     id: 51,
@@ -522,7 +522,7 @@ const vinylCollection = [
     genre: "Soul",
     coverUrl: "Pages/MarvinGaye/whatsgoinon-cover.jpg",
     pageUrl: "Pages/MarvinGaye/whatsgoinon.html",
-    addedDate: "2025-04-17"
+    addedDate: "2025-01-03"
   },
   {
     id: 53,
