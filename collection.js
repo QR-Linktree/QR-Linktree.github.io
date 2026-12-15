@@ -502,7 +502,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/gnx-cover.jpg",
     pageUrl: "Pages/KendrickLamar/gnx.html",
-    addedDate: "2025-02-01"
+    addedDate: "2025-04-17"
   },
   {
     id: 51,
@@ -522,7 +522,7 @@ const vinylCollection = [
     genre: "Soul",
     coverUrl: "Pages/MarvinGaye/whatsgoinon-cover.jpg",
     pageUrl: "Pages/MarvinGaye/whatsgoinon.html",
-    addedDate: "2025-01-03"
+    addedDate: "2025-04-17"
   },
   {
     id: 53,
