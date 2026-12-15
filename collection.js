@@ -82,7 +82,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/DangerMouse/cheatcodes-cover.jpg",
     pageUrl: "Pages/DangerMouse/cheatcodes.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-02-12"
   },
   {
     id: 9,
@@ -112,7 +112,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KanyeWest/lateregistration-cover.jpg",
     pageUrl: "Pages/KanyeWest/lateregistration.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-01-21"
   },
   {
     id: 12,
@@ -132,7 +132,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KanyeWest/mbdtf-cover.jpg",
     pageUrl: "Pages/KanyeWest/mbdtf.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-04-15"
   },
   {
     id: 14,
@@ -182,7 +182,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/tpab-cover.jpg",
     pageUrl: "Pages/KendrickLamar/tpab.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-01-18"
   },
   {
     id: 19,
@@ -202,7 +202,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/damn-cover.jpg",
     pageUrl: "Pages/KendrickLamar/damn.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-01-25"
   },
   {
     id: 21,
@@ -212,7 +212,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/KendrickLamar/mm&tbs-cover.jpg",
     pageUrl: "Pages/KendrickLamar/mm&tbs.html",
-    addedDate: "2025-03-23"
+    addedDate: "2024-03-23"
   },
   {
     id: 22,
@@ -272,7 +272,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/MFDoom/madvillainy-cover.jpg",
     pageUrl: "Pages/MFDoom/madvillainy.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-01-20"
   },
   {
     id: 28,
@@ -332,7 +332,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/PinkFloyd/tdsotm-cover.jpg",
     pageUrl: "Pages/PinkFloyd/tdsotm.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-01-23"
   },
   {
     id: 34,
@@ -342,7 +342,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/Queen/greatest2-cover.jpg",
     pageUrl: "Pages/Queen/greatest2.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-04-10"
   },
   {
     id: 35,
@@ -362,7 +362,7 @@ const vinylCollection = [
     genre: "Rock",
     coverUrl: "Pages/TameImpala/currents-cover.jpg",
     pageUrl: "Pages/TameImpala/currents.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-01-08"
   },
   {
     id: 37,
@@ -412,7 +412,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/TylerTheCreator/flowerboy-cover.jpg",
     pageUrl: "Pages/TylerTheCreator/flowerboy.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-01-24"
   },
   {
     id: 42,
@@ -422,7 +422,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/TylerTheCreator/cmiygl-cover.jpg",
     pageUrl: "Pages/TylerTheCreator/cmiygl.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-01-18"
   },
   {
     id: 43,
@@ -472,7 +472,7 @@ const vinylCollection = [
     genre: "Hip-Hop",
     coverUrl: "Pages/MacMiller/swimming-cover.jpg",
     pageUrl: "Pages/MacMiller/swimming.html",
-    addedDate: "2025-04-10"
+    addedDate: "2024-01-22"
   },
   {
     id: 48,
