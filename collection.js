@@ -843,5 +843,15 @@ const vinylCollection = [
     coverUrl: "Pages/Justice/gtavi-cover.jpg",
     pageUrl: "Pages/Justice/gtavi.html",
     addedDate: "2026-12-11"
+  },
+  {
+    id: 85,
+    title: "Die Lit",
+    artist: "Playboi Carti",
+    releaseDate: 2026,
+    genre: "Hip-Hop",
+    coverUrl: "Pages/PlayboiCarti/dielit-cover.jpg",
+    pageUrl: "Pages/PlayboiCarti/dielit.html",
+    addedDate: "2026-12-24"
   }
 ];
