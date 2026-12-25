@@ -848,7 +848,7 @@ const vinylCollection = [
     id: 85,
     title: "Die Lit",
     artist: "Playboi Carti",
-    releaseDate: 2026,
+    releaseDate: 2018,
     genre: "Hip-Hop",
     coverUrl: "Pages/PlayboiCarti/dielit-cover.jpg",
     pageUrl: "Pages/PlayboiCarti/dielit.html",
